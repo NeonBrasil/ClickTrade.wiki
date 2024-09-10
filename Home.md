@@ -1,8 +1,11 @@
-# Seja muito bem-vindo ao _ClickTrade_
+# Seja muito bem-vindo ao _ClickTrade™_
 
 
 
-A ClickTrade é uma empresa inovadora que se especializa no desenvolvimento de plataformas de Home Broker e soluções tecnológicas para o mercado financeiro. Com foco na automação de processos, nossa missão é proporcionar sistemas seguros, de alto desempenho e personalizados para corretoras de valores, garantindo a eficiência e a competitividade no mercado.
+![Black and Yellow Modern Trading Animated Social Media Video](https://github.com/user-attachments/assets/d6767bc0-cd06-4999-81bb-a4b8c89c070e)
+
+
+A **ClickTrade** é uma empresa inovadora que se especializa no desenvolvimento de plataformas de Home Broker e soluções tecnológicas para o mercado financeiro. Com foco na automação de processos, nossa missão é proporcionar sistemas seguros, de alto desempenho e personalizados para corretoras de valores, garantindo a eficiência e a competitividade no mercado.
 
 Atualmente, a ClickTrade está trabalhando no desenvolvimento de um sistema completo de Home Broker para a corretora fictícia Soy Stocks (S²).
 
