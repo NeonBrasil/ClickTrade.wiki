@@ -5,7 +5,8 @@
 ![diagramaSequenciaUC3](https://github.com/user-attachments/assets/ce4a0671-6d8a-4d98-b3c0-be527d01f7b4)
 
 # UC4
-![kkkk drawio](https://github.com/user-attachments/assets/8fe8672a-9712-481e-a974-9ea410a69b5d)
+
+![sfd_fzs drawio](https://github.com/user-attachments/assets/6153410d-ca70-4c6f-bf8d-e724ff957546)
 
 # UC7
 ![Diagrama sem nome drawio](https://github.com/user-attachments/assets/bedf6a1e-28a8-4993-afac-eae2ef4dc489)
