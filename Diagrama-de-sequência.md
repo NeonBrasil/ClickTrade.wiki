@@ -2,7 +2,8 @@
 ![diagramaSequenciaUC1](https://github.com/user-attachments/assets/8aca869b-50d8-43af-9d0b-535d9d29bb3b)
 
 # UC3
-![diagramaSequenciaUC3](https://github.com/user-attachments/assets/ce4a0671-6d8a-4d98-b3c0-be527d01f7b4)
+
+![meu corpo dói drawio](https://github.com/user-attachments/assets/89444abe-876f-4892-9934-4e97e94c29f9)
 
 # UC4
 
