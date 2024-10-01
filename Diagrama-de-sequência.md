@@ -17,6 +17,10 @@
 # UC7
 ![Diagrama sem nome drawio](https://github.com/user-attachments/assets/bedf6a1e-28a8-4993-afac-eae2ef4dc489)
 
+# UC8
+![Diagrama sem nome drawio (3)](https://github.com/user-attachments/assets/b727fd5c-7cb3-4de5-94ab-380ada7a4b89)
+
+
 # UC10
 ![image](https://github.com/user-attachments/assets/dfb92798-aba4-4718-ab20-8fa8cc343a3e)
 
