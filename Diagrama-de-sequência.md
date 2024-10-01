@@ -1,5 +1,5 @@
 # UC1
-![diagramaSequenciaUC1](https://github.com/user-attachments/assets/8aca869b-50d8-43af-9d0b-535d9d29bb3b)
+![UC1 drawio](https://github.com/user-attachments/assets/6c799fa3-7961-442b-af53-1bc6e4c3a39b)
 
 # UC3
 
