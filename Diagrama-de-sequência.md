@@ -28,6 +28,9 @@
 # UC8
 ![Diagrama sem nome drawio (3)](https://github.com/user-attachments/assets/b727fd5c-7cb3-4de5-94ab-380ada7a4b89)
 
+# UC9
+![Diagrama sem nome drawio (8)](https://github.com/user-attachments/assets/30a96539-89cf-4698-9d5f-d43ed0555770)
+
 
 # UC10
 ![Diagrama sem nome drawio (6)](https://github.com/user-attachments/assets/4493c5f6-8fe6-4d01-81b9-2ef71a2f834b)
