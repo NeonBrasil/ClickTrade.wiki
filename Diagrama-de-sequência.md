@@ -26,8 +26,7 @@
 
 
 # UC10
-![Diagrama sem nome drawio (5)](https://github.com/user-attachments/assets/d729a45e-abb8-4b57-b319-9f0c3b2ce289)
-
+![Diagrama sem nome drawio (6)](https://github.com/user-attachments/assets/4493c5f6-8fe6-4d01-81b9-2ef71a2f834b)
 
 
 # UC12
