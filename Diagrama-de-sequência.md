@@ -12,7 +12,8 @@
 
 
 # UC10
-![diagramaSequenciaUC10_page-0001](https://github.com/user-attachments/assets/4efcf5df-470c-4d08-82b7-762dcf13a25e)
+![image](https://github.com/user-attachments/assets/dfb92798-aba4-4718-ab20-8fa8cc343a3e)
+
 
 # UC12
 ![image](https://github.com/user-attachments/assets/8ca9c2fe-c846-4e6a-89a1-a73ca2ecb070)
