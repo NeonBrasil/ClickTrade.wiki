@@ -1,6 +1,10 @@
 # UC1
 ![Diagrama sem nome drawio (2)](https://github.com/user-attachments/assets/277388cf-6919-409f-90fd-d6ece8a8b297)
 
+# UC2
+
+![Diagrama sem nome drawio (4)](https://github.com/user-attachments/assets/6e099444-f60b-4686-80ce-691fbf98038f)
+
 
 # UC3
 
