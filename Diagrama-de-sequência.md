@@ -39,3 +39,6 @@
 # UC12
 ![12 drawio](https://github.com/user-attachments/assets/9202ff78-c528-41c8-b5d3-9a7655f9d488)
 
+# UC13
+![Diagrama sem nome drawio (9)](https://github.com/user-attachments/assets/c2ae852e-2ff8-423d-a77d-d1f94bba2d59)
+
