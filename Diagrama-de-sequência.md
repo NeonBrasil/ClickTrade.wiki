@@ -8,8 +8,7 @@
 ![diagramaSequenciaUC4_page-0001](https://github.com/user-attachments/assets/b77b4227-28c5-49b9-8255-e76d0ad4045f)
 
 # UC7
-![image](https://github.com/user-attachments/assets/f1bbc4c9-364b-4643-b42f-8df6fdff450a)
-
+![Diagrama sem nome drawio](https://github.com/user-attachments/assets/bedf6a1e-28a8-4993-afac-eae2ef4dc489)
 
 # UC10
 ![image](https://github.com/user-attachments/assets/dfb92798-aba4-4718-ab20-8fa8cc343a3e)
