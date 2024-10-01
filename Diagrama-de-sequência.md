@@ -42,3 +42,6 @@
 # UC13
 ![Diagrama sem nome drawio (9)](https://github.com/user-attachments/assets/c2ae852e-2ff8-423d-a77d-d1f94bba2d59)
 
+# UC14
+![Diagrama sem nome drawio (10)](https://github.com/user-attachments/assets/02f3b2ab-0840-4ded-9e27-174c7b9a6db1)
+
