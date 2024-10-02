@@ -2,10 +2,11 @@ O diagrama de estados é derivado do diagrama de classes para representar o comp
 
 
 <details>
-  <summary>Spoiler?</summary>
+  <summary>Diagrama de Classes</summary>
 
-  > Ih, olha o ganso 
+ ![](https://github.com/NeonBrasil/ClickTrade/blob/main/diagrama-classes.png)
 
 </details>
+
 ### Classe - Carteira 
 ![](https://github.com/NeonBrasil/ClickTrade/blob/main/estados-carteira.jpeg)
