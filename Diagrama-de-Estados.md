@@ -11,3 +11,7 @@ O diagrama de estados é derivado do diagrama de classes para representar o comp
 
 ### Classe - Carteira 
 ![](https://github.com/NeonBrasil/ClickTrade/blob/main/estados-carteira.jpeg)
+
+### Classe - Ordem de compra e venda
+![](https://github.com/NeonBrasil/ClickTrade/blob/main/diagram02.drawio%20(1).png)
+
