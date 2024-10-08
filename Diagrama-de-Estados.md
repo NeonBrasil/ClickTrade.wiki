@@ -17,7 +17,9 @@ O diagrama de estados é derivado do diagrama de classes para representar o comp
 
 
 ### Classe - Ação
-![Diagrama sem nome drawio (13)](https://github.com/user-attachments/assets/89c1a6d5-21a8-41a6-b9c8-90250e978c2b)
+
+![Diagrama sem nome drawio (16)](https://github.com/user-attachments/assets/98bd1a2b-0f38-4a24-af3e-74529326f6b3)
+
 
 ### Classe - Cliente
 ![Diagrama sem nome drawio (12)](https://github.com/user-attachments/assets/d4a5994b-db95-4987-83a8-2dbaf8bed227)
