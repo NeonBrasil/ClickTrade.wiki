@@ -19,4 +19,6 @@ O diagrama de estados é derivado do diagrama de classes para representar o comp
 ![](https://github.com/NeonBrasil/ClickTrade/blob/main/diagrama03.drawio.png)
 
 ### Classe - Cliente
-![](https://github.com/NeonBrasil/ClickTrade/blob/main/diagramaDeEstados2.drawio.png)
+![Diagrama sem nome drawio (12)](https://github.com/user-attachments/assets/d4a5994b-db95-4987-83a8-2dbaf8bed227)
+
+
