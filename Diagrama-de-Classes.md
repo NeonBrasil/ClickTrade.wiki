@@ -1,3 +1,2 @@
 
-![image](https://github.com/user-attachments/assets/2db71a14-bc70-4ae1-9bdd-cde6bab1aa67)
-
+![digramaDb](https://github.com/user-attachments/assets/dc1a88a3-a376-42f6-a31b-d6ca6ecc22c9)
