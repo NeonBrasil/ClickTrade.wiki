@@ -13,7 +13,8 @@ O diagrama de estados é derivado do diagrama de classes para representar o comp
 ![](https://github.com/NeonBrasil/ClickTrade/blob/main/estados-carteira.jpeg)
 
 ### Classe - Ordem de compra e venda
-![](https://github.com/NeonBrasil/ClickTrade/blob/main/diagram02.drawio%20(1).png)
+![Diagrama sem nome drawio (14)](https://github.com/user-attachments/assets/e6d0a90c-76ed-4930-8baf-ffdb9f66092a)
+
 
 ### Classe - Ação
 ![Diagrama sem nome drawio (13)](https://github.com/user-attachments/assets/89c1a6d5-21a8-41a6-b9c8-90250e978c2b)
