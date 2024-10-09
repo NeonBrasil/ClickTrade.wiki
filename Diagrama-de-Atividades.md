@@ -9,3 +9,5 @@ Os diagramas de atividades são uma ferramenta da UML usada para modelar o fluxo
 ### Conferir Documentação 
 ![](https://github.com/NeonBrasil/ClickTrade/blob/main/atv-conf-cad.drawio.png)
 
+### Modificar Cadastro 
+![](https://github.com/NeonBrasil/ClickTrade/blob/main/atv-mod-cad.drawio.png)
