@@ -17,3 +17,6 @@ Os diagramas de atividades são uma ferramenta da UML usada para modelar o fluxo
 
 ### Cancelar Ordem de Compra/Venda
 ![](https://github.com/NeonBrasil/ClickTrade/blob/main/WhatsApp%20Image%202024-10-14%20at%2020.17.26.jpeg)
+
+## Consultar Status Compra/Venda
+![](https://github.com/NeonBrasil/ClickTrade/blob/main/WhatsApp%20Image%202024-10-14%20at%2020.23.00.jpeg)
