@@ -30,5 +30,8 @@ Os diagramas de atividades são uma ferramenta da UML usada para modelar o fluxo
 ### Consultar Carteira De Ações
 ![](https://github.com/user-attachments/assets/0c7de7a2-1af2-41fa-9cbf-362b40a14a65)
 
+### Simular Opção de Negócios Compra e Venda
+![Diagrama sem nome drawio (18)](https://github.com/user-attachments/assets/47738476-d303-4407-8a8b-7947706ad2e7)
+
 ### Prestar Suporte
 ![](https://github.com/NeonBrasil/ClickTrade/blob/main/atv-.suportedrawio.drawio.png)
